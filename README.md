@@ -1,6 +1,6 @@
-ipv6服务器端口12345
+ipv6-iot服务器端口12345
 
-
+./hap bridge 运行服务器 
 
 # libhap
 
