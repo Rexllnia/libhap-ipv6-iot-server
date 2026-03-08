@@ -1,3 +1,7 @@
+ipv6服务器端口12345
+
+
+
 # libhap
 
 License: MIT
